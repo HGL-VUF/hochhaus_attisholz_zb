@@ -1,0 +1,17 @@
+{
+  "supabaseUrl": "https://rnjcpableasmvoiedkqr.supabase.co",
+  "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJuamNwYWJsZWFzbXZvaWVka3FyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDA2ODE0MTYsImV4cCI6MjA1NjI1NzQxNn0.iBYTjPmMxnURRdrUlndyHGqSbipxBKbGf8vbrXAIWfA",
+  "projects": [
+    {
+      "id": "hochhaus_attisholz",
+      "name": "hochhaus_attisholz",
+      "paths": {
+        "pdfs": "hochhaus_attisholz/pdfs",
+        "outputImages": "hochhaus_attisholz/output_images",
+        "outputTiles": "hochhaus_attisholz/output_tiles",
+        "teamsFile": "hochhaus_attisholz/pdfs/teams.json"
+      }
+    }
+  ],
+  "defaultProject": "hochhaus_attisholz"
+} 
